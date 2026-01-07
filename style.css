@@ -1,0 +1,138 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000021;
+    color:white;
+    font-family:'Times New Roman', Times, serif;
+    transition:0.3s;
+}
+
+body.light{
+    background:#f4f4f4;
+    color:#111;
+}
+
+nav{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    height:80px;
+}
+
+.nav{
+    display:flex;
+    gap:20px;
+}
+
+.nav a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.nav a.active{
+    color:rgb(222,137,195);
+}
+
+.left{
+    font-size:1.5rem;
+}
+
+.purple{
+    color:rgb(222,137,195);
+}
+
+.firstSection{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:80px auto;
+}
+
+.leftSection{
+    width:45%;
+    font-size:3rem;
+}
+
+.typing{
+    font-size:2rem;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:rgb(222,137,195);
+    cursor:pointer;
+}
+
+.rightSection img{
+    max-width:380px;
+}
+
+/* Page sections */
+.pageSection{
+    width: 70%;
+    margin: 120px auto;     /* more breathing space */
+    padding: 60px;          /* inside spacing */
+    border-radius: 20px;
+    text-align: center;
+     background: rgba(183, 160, 237, 0.05);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+}
+
+
+.skill-list{
+    list-style:none;
+    margin:20px 0 40px;
+}
+
+.skill-list li{
+    background: rgba(255,255,255,0.08);
+    margin: 15px auto;
+    padding: 15px;
+    width: 60%;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.skill-list li:hover{
+    transform: translateX(10px);
+    background: rgb(222,137,195);
+    color: black;
+}
+
+
+.project-card{
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    margin:15px auto;
+    border-radius:10px;
+}
+.pageSection h2{
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: rgb(222,137,195);
+    position: relative;
+}
+.pageSection h2::after{
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: rgb(222,137,195);
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 10px;
+}
+.pageSection p{
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
